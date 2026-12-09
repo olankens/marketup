@@ -1,6 +1,6 @@
 services:
   mongodb:
-    image: mongo:7.0.50
+    image: mongo:9.0.9
     container_name: mongodb
     restart: always
     ports:
